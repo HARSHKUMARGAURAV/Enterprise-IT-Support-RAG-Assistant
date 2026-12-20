@@ -1,0 +1,7 @@
+.env
+__pycache__/
+data/index/
+data/hf_cache/
+data/app.db
+data/chunks.jsonl
+*.pyc

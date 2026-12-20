@@ -1,0 +1,16 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+streamlit>=1.33
+requests>=2.31
+chromadb>=0.5
+sentence-transformers>=3.0
+rank-bm25>=0.2.2
+python-frontmatter>=1.1
+langchain-text-splitters>=0.2
+google-genai>=1.0
+python-dotenv>=1.0
+numpy
+pandas
+tqdm
+pytest
+httpx
